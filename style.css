@@ -1,0 +1,128 @@
+body {
+  font-family: Arial, sans-serif;
+  background: url("to\ do\ list.jpg") no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+
+.todo-container {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+  width: 600px;
+  height: 200px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+.input-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 15px;
+}
+
+#task-input, #priority, #due-date, #category {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#add-task {
+  padding: 10px 15px;
+  border: none;
+  background: #28a745;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+  text-align: center;
+  margin-left: 250px;
+  margin-top: 10px;
+}
+
+#add-task:hover {
+  background: #218838;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #f9f9f9;
+  padding: 10px;
+  border: 1px solid #ddd;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 5px;
+  flex-wrap: wrap;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.priority-High { border-left: 5px solid red; }
+.priority-Medium { border-left: 5px solid orange; }
+.priority-Low { border-left: 5px solid green; }
+
+button {
+  margin-left: 5px;
+  padding: 5px 8px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit {
+  background: #ffc107;
+  color: #fff;
+}
+
+.delete {
+  background: #dc3545;
+  color: #fff;
+}
+
+.task-details {
+  font-size: 12px;
+  color: #666;
+  margin-top: 4px;
+}
+/* Default desktop styles are already in your code */
+
+/* 📱 Mobile responsiveness */
+@media (max-width: 600px) {
+  body {
+    margin: 10px;
+    font-size: 16px;
+  }
+
+  #taskInput {
+    width: 100%;   /* Full width input */
+    margin-bottom: 10px;
+  }
+
+  button {
+    width: 100%;   /* Full width buttons */
+    margin: 5px 0;
+  }
+
+  #task-list li {
+    flex-direction: column;   /* Stack text + buttons */
+    align-items: flex-start;
+  }
+}
